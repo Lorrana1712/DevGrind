@@ -1,0 +1,262 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Café DevGrind ☕</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .card:hover {
+            box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero -->
+    <section id="inicio" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-7 text-center text-md-start">
+                    <h1 class="display-4">O café que mantém seu código rodando ☕💻</h1>
+                    <p class="lead">DevGrind é um café especial, pensado para programadores que precisam de energia e foco para enfrentar qualquer bug!</p>
+                    <a href="#planos" class="btn btn-primary btn-lg">Assine Agora</a>
+                </div>
+                <div class="col-12 col-md-5 mt-4 mt-md-0">
+                    <img src="img/cafe-pacote.jpg" alt="Café DevGrind" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Por que escolher o DevGrind?</h2>
+            <div class="row">
+                <div class="col-12 col-md-4 mb-4 mb-md-0">
+                    <h4>⚡ Energia Extra</h4>
+                    <p>Uma dose perfeita de cafeína para manter você ligado durante maratonas de código.</p>
+                </div>
+                <div class="col-12 col-md-4 mb-4 mb-md-0">
+                    <h4>💡 Clareza Mental</h4>
+                    <p>Ingredientes selecionados que aumentam seu foco e diminuem a fadiga mental.</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h4>🌱 Sustentável</h4>
+                    <p>Produzido com grãos orgânicos, respeitando o meio ambiente e o produtor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos -->
+    <section id="planos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Escolha seu Plano</h2>
+            <div class="row">
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center">Plano Júnior</div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">R$29/mês</h5>
+                            <p class="card-text">Ideal para iniciantes que querem energia sem gastar muito.</p>
+                            <a href="#assinatura" class="btn btn-primary">Assinar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100 border-primary">
+                        <div class="card-header text-center">Plano Pleno ⭐</div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">R$59/mês</h5>
+                            <p class="card-text">A escolha mais popular entre devs: energia e equilíbrio no seu dia a dia.</p>
+                            <a href="#assinatura" class="btn btn-primary">Assinar</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-header text-center">Plano Sênior</div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">R$99/mês</h5>
+                            <p class="card-text">Para os veteranos do código que precisam de energia máxima!</p>
+                            <a href="#assinatura" class="btn btn-primary">Assinar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assinatura -->
+    <section id="assinatura" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Finalize sua Assinatura</h2>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <div class="card shadow">
+                        <div class="card-header text-center bg-primary text-white">
+                            <h4>Formulário de Assinatura</h4>
+                        </div>
+                        <div class="card-body">
+                            <form id="formAssinatura">
+                                <div class="mb-3">
+                                    <label class="form-label">Nome Completo</label>
+                                    <input type="text" class="form-control" id="assinaturaNome" placeholder="Digite seu nome" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">E-mail</label>
+                                    <input type="email" class="form-control" id="assinaturaEmail" placeholder="Digite seu e-mail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Endereço</label>
+                                    <input type="text" class="form-control" id="assinaturaEndereco" placeholder="Rua, número, cidade">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Plano</label>
+                                    <select class="form-select" id="assinaturaPlano" required>
+                                        <option selected disabled>Escolha um plano...</option>
+                                        <option>Plano Júnior - R$29/mês</option>
+                                        <option>Plano Pleno - R$59/mês</option>
+                                        <option>Plano Sênior - R$99/mês</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Forma de Pagamento</label>
+                                    <select class="form-select" id="assinaturaPagamento" required>
+                                        <option selected disabled>Selecione...</option>
+                                        <option>Cartão de Crédito</option>
+                                        <option>Boleto Bancário</option>
+                                        <option>Pix</option>
+                                    </select>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">Confirmar Assinatura</button>
+                                </div>
+                            </form>
+                            <div id="mensagemAssinatura" class="alert alert-success mt-4 d-none"></div>
+                        </div>
+                        <div class="card-footer text-center">
+                            <small>☕ DevGrind - Energia para seu código!</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="py-5">
+        <div class="container d-flex flex-column justify-content-center align-items-center mt-5">
+            <h2 class="mb-2 text-center">Ficou com Alguma Dúvida?</h2>
+            <p>Nossa equipe está pronta para te ajudar.</p>
+
+            <!-- Botão que abre o modal -->
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exemploModal">
+                Abrir Formulário de Contato
+            </button>
+
+            <!-- Modal -->
+            <div class="modal fade" id="exemploModal" tabindex="-1" aria-labelledby="exemploModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="exemploModalLabel">Formulário de Contato</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form id="contatoForm">
+                                <div class="mb-3">
+                                    <label for="contatoNome" class="form-label">Seu Nome</label>
+                                    <input type="text" class="form-control" id="contatoNome" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contatoEmail" class="form-label">Seu E-mail</label>
+                                    <input type="email" class="form-control" id="contatoEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contatoMensagem" class="form-label">Mensagem</label>
+                                    <textarea class="form-control" id="contatoMensagem" rows="3" required></textarea>
+                                </div>
+                                <div id="mensagemSucesso" class="alert alert-success d-none">
+                                    ✅ Obrigado! Nossa equipe entrará em contato em breve.
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                            <button type="button" class="btn btn-primary" id="btnEnviar">Enviar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Scripts personalizados -->
+    <script>
+        // Formulário de assinatura
+        document.getElementById("formAssinatura").addEventListener("submit", function(e) {
+            e.preventDefault();
+            let nome = document.getElementById("assinaturaNome").value;
+            let plano = document.getElementById("assinaturaPlano").value;
+            let formulario = document.getElementById("formAssinatura");
+            let mensagem = document.getElementById("mensagemAssinatura");
+
+            mensagem.textContent = `🎉 Parabéns ${nome}! Sua assinatura do ${plano} foi confirmada com sucesso.`;
+            mensagem.classList.remove("d-none");
+            formulario.style.display = "none";
+
+            setTimeout(() => {
+                mensagem.classList.add("d-none");
+            }, 5000);
+        });
+
+        // Formulário de contato
+        const btnEnviar = document.getElementById("btnEnviar");
+        btnEnviar.addEventListener("click", function () {
+            const nome = document.getElementById("contatoNome").value.trim();
+            const email = document.getElementById("contatoEmail").value.trim();
+            const mensagemCampo = document.getElementById("contatoMensagem").value.trim();
+            const mensagemSucesso = document.getElementById("mensagemSucesso");
+            const formulario = document.getElementById("contatoForm");
+            const modalEl = document.getElementById('exemploModal');
+            const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
+
+            if (nome && email && mensagemCampo) {
+                // Esconde campos do formulário
+                formulario.querySelectorAll('input, textarea').forEach(el => el.style.display = "none");
+
+                // Mostra mensagem de sucesso
+                mensagemSucesso.classList.remove("d-none");
+
+                // Desativa botão
+                btnEnviar.disabled = true;
+                btnEnviar.innerText = "Enviado ✅";
+
+                // Fecha o modal após 3 segundos
+                setTimeout(() => {
+                    modalInstance.hide();
+                    // Restaura estado para enviar novamente se abrir o modal
+                    formulario.querySelectorAll('input, textarea').forEach(el => el.style.display = "block");
+                    mensagemSucesso.classList.add("d-none");
+                    btnEnviar.disabled = false;
+                    btnEnviar.innerText = "Enviar";
+                    formulario.reset();
+                }, 3000);
+            } else {
+                alert("Por favor, preencha todos os campos antes de enviar.");
+            }
+        });
+    </script>
+</body>
+</html>
